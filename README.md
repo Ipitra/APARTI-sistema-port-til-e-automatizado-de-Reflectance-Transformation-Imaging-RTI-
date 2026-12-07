@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="APARTI Logo" width="160" />
+  <img src="assets/Captura de tela 2026-12-07 005055.png" alt="APARTI Logo" width="160" />
 </div>
 
 # 🏛️ APARTI: Archaeological Portable Automated Reflectance Transformation Imaging (`APARTI`)
